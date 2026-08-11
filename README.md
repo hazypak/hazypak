@@ -1,9 +1,4 @@
 # Hi there, I'm Muhammad Hazqeel 👋
-  _  _   _    _____  ____  _____ _____ _     
- | || | /_\  |_  / ||  _ \| ____| ____| |    
- | __ |/ _ \  / /  || |_) |  _| |  _| | |___ 
- |_||_/_/ \_\/___| ||__\_/|____||____|_____|
-
 
  15-Year-Old AI Engineer & Full-Stack Builder based in the UAE.
 
