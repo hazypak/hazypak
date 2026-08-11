@@ -26,7 +26,13 @@ Tools & Environment
 
 Git • GitHub • VS Code • Linux • Docker
 
-<img width="741" height="357" alt="image" src="https://github.com/user-attachments/assets/cf639eff-6f1b-4f94-9470-cdc451b8fd7d" />
+| Project | Description | Tech Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **GCP Chassis Decoder** | Vehicle chassis decoding engine with custom DNS, SSL routing & indexing. | GCP, Next.js, Vercel | https://chassis-decoder.vercel.app/ |
+| **Pixel Planet Healers** | Web-based interactive game focused on eco-restoration. | React, Web Graphics | https://pixel-planet-healers.lovable.app/ |
+| **GHM Global Networks** | High-conversion commercial client web app & agency deployment. | React, Tailwind, Vercel | https://ghmglobalnetworks.vercel.app/ |
+| **Autonomous AI Agents** | Multi-agent automation systems using local Ollama LLMs. | Python, Ollama, Agentic AI | Private Repo |
+| **The Nodes SMP** | Multiplayer Minecraft Java server with automated Discord integration. | Java, Discord API, Linux | Server Network |
 
 📫 Connect With Me
 Portfolio: hazypak.vercel.app
